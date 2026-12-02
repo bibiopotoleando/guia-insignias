@@ -1,0 +1,31 @@
+.navidad-2026 {
+  box-sizing: border-box;
+  width: min(100% - 1rem, 960px);
+  margin: clamp(1.25rem, 4vw, 2.5rem) auto;
+  padding: clamp(0.75rem, 3vw, 2rem);
+  border: 1px solid #6f906d;
+  border-radius: 18px;
+  background: #192e25;
+  color: #fff3d8;
+  font: 1rem/1.35 system-ui, sans-serif;
+  text-align: left;
+}
+.navidad-2026 header { margin: 0 0 1rem; text-align: left; }
+.navidad-2026 header p { margin: 0; color: #f0c983; font-weight: 650; }
+.navidad-2026 header h2 { margin: 0.3rem 0 0; font: clamp(1.45rem, 4vw, 2.15rem)/1.1 Georgia, serif; color: inherit; }
+.navidad-2026 .navidad-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 8.5rem),1fr)); gap: .55rem; margin: 0; padding: 0; list-style: none; }
+.navidad-2026 li { min-height: 6rem; padding: .65rem .35rem; border: 1px solid #587361; border-radius: .6rem; background: #263d31; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: .18rem; }
+.navidad-2026 li strong { color: #ffda92; }
+.navidad-2026 li span { font-size: .82rem; }
+.navidad-2026 .navidad-dia img { width: 52px; height: 56px; object-fit: contain; }
+.navidad-2026 .nivel-3.abierta { background: #34493b; }
+.navidad-2026 .nivel-4.abierta { background: #514334; }
+.navidad-2026 .nivel-5.abierta { background: #5a3934; }
+.navidad-2026 [aria-current="date"] { outline: 2px solid #ffdc96; outline-offset: -2px; }
+.navidad-2026 .navidad-insignia img { width: 85px; height: 65px; object-fit: contain; }
+.navidad-2026 .navidad-insignia.conseguida { border-color: #efc482; }
+.navidad-2026 .navidad-estado { color: #edcc99; }
+@media (max-width: 430px) { .navidad-2026 .navidad-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+#calendario-adviento-2026 .navidad-grid { grid-template-columns: repeat(5,minmax(0,1fr)); }
+@media (max-width: 700px) { #calendario-adviento-2026 .navidad-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media (max-width: 430px) { #calendario-adviento-2026 .navidad-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
