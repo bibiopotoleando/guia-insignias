@@ -1,0 +1,64 @@
+{
+  "insignias": [
+    {
+      "id": "nadal26_gordo",
+      "nombre": "El Gordo del Bosque",
+      "emoji": "👑",
+      "imagenAlbum": "nadal26_gordo.png"
+    },
+    {
+      "id": "nadal26_segundo",
+      "nombre": "La Fortuna del Bosque",
+      "emoji": "⭐",
+      "imagenAlbum": "nadal26_segundo.png"
+    },
+    {
+      "id": "nadal26_terceiro",
+      "nombre": "Un Poco de Suerte",
+      "emoji": "🍀",
+      "imagenAlbum": "nadal26_terceiro.png"
+    },
+    {
+      "id": "nadal26_sorte",
+      "nombre": "La Suerte Llamó a la Puerta",
+      "emoji": "🎀",
+      "imagenAlbum": "nadal26_sorte.png"
+    },
+    {
+      "id": "nadal26_quinto",
+      "nombre": "El Cascabel de la Suerte",
+      "emoji": "🔔",
+      "imagenAlbum": "nadal26_quinto.png"
+    },
+    {
+      "id": "nadal26_juego_regalos",
+      "nombre": "Maestría de los Regalos",
+      "emoji": "🎁",
+      "imagenAlbum": "nadal26_juego_regalos.png"
+    },
+    {
+      "id": "nadal26_juego_frase",
+      "nombre": "Maestría de las Palabras",
+      "emoji": "📖",
+      "imagenAlbum": "nadal26_juego_frase.png"
+    },
+    {
+      "id": "nadal26_juego_taller",
+      "nombre": "Detective del Taller",
+      "emoji": "🔍",
+      "imagenAlbum": "nadal26_juego_taller.png"
+    },
+    {
+      "id": "nadal26_juego_cartas",
+      "nombre": "Campeón del Taller",
+      "emoji": "🃏",
+      "imagenAlbum": "nadal26_juego_cartas.png"
+    },
+    {
+      "id": "nadal26_juego_escape",
+      "nombre": "Llave del Bosque Nevado",
+      "emoji": "🗝️",
+      "imagenAlbum": "nadal26_juego_escape.png"
+    }
+  ]
+}
